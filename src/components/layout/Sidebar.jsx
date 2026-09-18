@@ -34,8 +34,8 @@ export const Sidebar = ({ isOpen, onClose }) => {
 
   return (
     <>
-      {isOpen && <div className="fixed inset-0 z-40 bg-slate-900/50 md:hidden" onClick={onClose} />}
-      <aside className={`fixed inset-y-0 left-0 z-40 w-64 bg-slate-900 text-slate-300 flex flex-col transition-transform duration-200 ease-in-out md:static md:translate-x-0 ${isOpen ? 'translate-x-0' : '-translate-x-full'}`}>
+      {isOpen && <div className="fixed top-16 inset-x-0 bottom-0 z-40 bg-slate-900/50 md:hidden" onClick={onClose} />}
+      <aside className={`fixed top-16 bottom-0 left-0 z-40 w-64 bg-slate-900 text-slate-300 flex flex-col transition-transform duration-200 ease-in-out md:translate-x-0 ${isOpen ? 'translate-x-0' : '-translate-x-full'}`}>
         <div className="flex items-center justify-between p-4 border-b border-slate-800 md:hidden">
           <span className="font-bold text-white text-base">Parivaar Saathi</span>
           <button onClick={onClose} className="text-slate-400 hover:text-white p-1 rounded"><X className="w-5 h-5" /></button>

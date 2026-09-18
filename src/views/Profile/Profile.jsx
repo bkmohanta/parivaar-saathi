@@ -1,4 +1,4 @@
-import React from 'react';
+import React , { useEffect } from 'react';
 import { useApp } from '../../hooks/useApp.js';
 import {
   User,
@@ -44,6 +44,10 @@ export const Profile = () => {
     addToast('Medication reminder audio chime tested.', 'info');
   };
 
+  const handleToggleTheme = (val) => {
+    updateSettings({ theme: val ? 'dark' : 'light' });
+  };
+
   const getRoleVariant = (role) => {
     if (role === 'admin') return 'purple';
     if (role === 'caregiver') return 'success';
@@ -83,6 +87,21 @@ export const Profile = () => {
               </div>
             </div>
           </div>
+        </CardContent>
+      </Card>
+
+      {/* Appearance */}
+      <Card>
+        <CardHeader>
+          <CardTitle>Appearance & Display</CardTitle>
+        </CardHeader>
+        <CardContent className="p-5">
+          <Toggle
+            label="Dark Mode"
+            description="Switch the interface to a dark color theme"
+            checked={settings?.theme === 'dark'}
+            onChange={handleToggleTheme}
+          />
         </CardContent>
       </Card>
 

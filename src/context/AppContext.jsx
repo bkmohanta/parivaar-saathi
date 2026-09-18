@@ -75,6 +75,11 @@ export const AppProvider = ({ children }) => {
     refreshData();
   }, [refreshData]);
 
+  // Apply the dark/light theme to the whole app whenever settings.theme changes
+  useEffect(() => {
+    document.documentElement.classList.toggle('dark', settings?.theme === 'dark');
+  }, [settings?.theme]);
+
   // Sync current user session
   const login = async (email, password) => {
     try {
