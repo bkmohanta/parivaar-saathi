@@ -108,17 +108,6 @@ npm run build
 
 ---
 
-## Demonstration Credentials (Synthetic Data Only)
-
-| Role | Name | Email | Password | Access Scope |
-| :--- | :--- | :--- | :--- | :--- |
-| **Nurse** | Anita Deshmukh | `anita.nurse@parivaarsaathi.demo` | `Nurse@1234` | Assigned to Sharma Family Circle |
-| **Nurse** | Vikram Patel | `vikram.nurse@parivaarsaathi.demo` | `Nurse@1234` | Assigned to Nair Family Circle (isolated from Sharma) |
-| **Family Member** | Priya Sharma | `priya.family@parivaarsaathi.demo` | `Family@1234` | Sharma Family Circle (`Ramesh`, `Sunita`) |
-| **Family Member** | Meera Nair | `meera.family@parivaarsaathi.demo` | `Family@1234` | Nair Family Circle (`Lakshmi`) |
-| **Patient** | Ramesh Sharma | `ramesh.patient@parivaarsaathi.demo` | `Patient@1234` | Read-only own records (Sharma Family) |
-| **Patient** | Lakshmi Nair | `lakshmi.patient@parivaarsaathi.demo` | `Patient@1234` | Read-only own records (Nair Family) |
-
 ### Onboarding Rules
 - **Family Members** can self-register on the **Family Register** tab.
 - **Patients** and additional **Nurses** cannot publicly self-register; a Family Member generates an invitation code from **My Family** or **Care Team / Nurse**, and the invitee activates their account on the **Accept Invite** tab.
